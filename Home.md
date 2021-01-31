@@ -6,5 +6,5 @@ I do not take contributions for my developments.  If you find the my integration
 
 ## General Notes
 Installation into HE can be accomplished in several ways.
-# Hubitat Package Manager (HPM).  This application allows you to select and install integrations, drivers, and applications by choosing these from a search list.  Additionally, HPM tracks changes in the files and allows you to readily update the files.  The link to the Community Page for HPM is:  https://community.hubitat.com/t/beta-hubitat-package-manager/38016.
+Hubitat Package Manager (HPM).  This application allows you to select and install integrations, drivers, and applications by choosing these from a search list.  Additionally, HPM tracks changes in the files and allows you to readily update the files.  The link to the Community Page for HPM is:  [Hubitat Package Manager](https://community.hubitat.com/t/beta-hubitat-package-manager/38016).
 HE provides documentation on a lot of general topics.  The links below are important to newer users and apply to all of the 
