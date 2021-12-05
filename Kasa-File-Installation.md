@@ -1,6 +1,6 @@
 At the bottom of this section are links to the most current file versions.
 
-[](https://github.com/DaveGut/HubitatActive/blob/master/KasaDevices/Docs/Installation.pdf)
+![](https://github.com/DaveGut/HubitatActive/blob/master/KasaDevices/Docs/Installation.pdf)
 
 # File Locations
 Installation Instructions:  https://github.com/DaveGut/HubitatActive/blob/master/KasaDevices/Docs/install.pdf
