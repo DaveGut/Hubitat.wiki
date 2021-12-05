@@ -1,2 +1,17 @@
-[](https://github.com/DaveGut/HubitatActive/blob/master/KasaDevices/Docs/Documentation.htm)
-https://github.com/DaveGut/HubitatActive/blob/master/KasaDevices/Docs/Documentation.htm
+At the bottom of this section are links to the most current file versions.
+
+[](https://github.com/DaveGut/HubitatActive/blob/master/KasaDevices/Docs/Installation.pdf)
+
+# File Locations
+Installation Instructions:  https://github.com/DaveGut/HubitatActive/blob/master/KasaDevices/Docs/install.pdf
+
+Update Instructions:  https://github.com/DaveGut/HubitatActive/blob/master/KasaDevices/Docs/update.pdf
+
+Application Description:  https://github.com/DaveGut/HubitatActive/blob/master/KasaDevices/Docs/appDesc.pdf
+
+Device Capabilities:  https://github.com/DaveGut/HubitatActive/blob/master/KasaDevices/Docs/cmdsAttrs.pdf
+
+Device Preferences:  https://github.com/DaveGut/HubitatActive/blob/master/KasaDevices/Docs/prefs.pdf
+
+Troubleshooting Guide:  https://github.com/DaveGut/HubitatActive/blob/master/KasaDevices/Docs/trouble.pdf
+
