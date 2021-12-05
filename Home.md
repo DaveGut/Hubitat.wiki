@@ -4,7 +4,7 @@ This Wiki contains information on the various applications, drivers, and integra
 ## Wiki Contents / Links
 * [Installation](https://github.com/DaveGut/HubitatActive/wiki/Hubitat-App-and-Driver-File-Installation)
 
-* [Kasa Devices / Kasa Cloud Devices](https://github.com/DaveGut/HubitatActive/wiki/Hubitat-App-and-Driver-File-Installation)
+* [Kasa Devices / Kasa Cloud Devices](https://github.com/DaveGut/HubitatActive/wiki/Kasa-Devices)
 
 
 ## Contributions.
