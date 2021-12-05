@@ -1,9 +1,6 @@
 # Dave Gutheinz Hubitat Active Wiki
 This Wiki contains information on the various applications, drivers, and integrations I have created for Hubitat Environment (HE).  It is a growing Wiki that will (time permitting) include all of the items within the repository.
 
-## Contributions.
-I do not take contributions for my developments.  If you find the my integrations to be of value, you may make a donation to the charity of your choice.
-
 ## File installation
 Installation into HE can be accomplished in several ways.
 ### Hubitat Package Manager (HPM).
@@ -11,6 +8,9 @@ This application allows you to select and install integrations, drivers, and app
 
 ### Manual Method:
 HE provides documentation on a lot of general topics.  The links below are valuable and important.
+
+## Contributions.
+I do not take contributions for my developments.  If you find the my integrations to be of value, you may make a donation to the charity of your choice.
 
 [Hubitat Elevation Documentation](https://docs.hubitat.com/index.php?title=Hubitat_Elevation_Documentation)
 
