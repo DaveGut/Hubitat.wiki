@@ -1,5 +1,8 @@
 At the bottom of this section are links to the most current file versions.
 
+![Kasa Plug and Switch Device Page](https://github.com/DaveGut/Hubitat-TP-Link-Integration/blob/master/Images/plug-switch.png)
+
+
 ![f](https://github.com/DaveGut/HubitatActive/blob/master/KasaDevices/Docs/Installation.pdf)
 
 # File Locations
